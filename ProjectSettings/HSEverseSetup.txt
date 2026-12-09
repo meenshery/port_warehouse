@@ -1,0 +1,2 @@
+HSEverse project setup done 2026-11-16 00:12
+Delete this file to run the setup again on the next editor load.

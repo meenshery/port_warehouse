@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 46a04edc536618d45b42fa8f2fb80b4b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52856
+  packageName: Warehouse Building
+  packageVersion: 1.3
+  assetPath: Assets/Warehouse_Environment/IndustrialTrashPack/Materials/Dumpster_Clean.mat
+  uploadId: 883148

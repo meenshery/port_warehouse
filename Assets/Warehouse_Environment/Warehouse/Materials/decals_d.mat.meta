@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 867af95c016c53e4c9e124422e3f3c43
+timeCreated: 1451223486
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52856
+  packageName: Warehouse Building
+  packageVersion: 1.3
+  assetPath: Assets/Warehouse_Environment/Warehouse/Materials/decals_d.mat
+  uploadId: 883148

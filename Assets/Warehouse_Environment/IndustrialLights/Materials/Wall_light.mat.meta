@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 34f8dca0a26e77e42bb174c5c42e87d8
+timeCreated: 1437074367
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52856
+  packageName: Warehouse Building
+  packageVersion: 1.3
+  assetPath: Assets/Warehouse_Environment/IndustrialLights/Materials/Wall_light.mat
+  uploadId: 883148

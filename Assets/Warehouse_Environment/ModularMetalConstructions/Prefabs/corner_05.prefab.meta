@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 757c29aea9dceab4fb3427b5570416f9
+timeCreated: 1427653939
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52856
+  packageName: Warehouse Building
+  packageVersion: 1.3
+  assetPath: Assets/Warehouse_Environment/ModularMetalConstructions/Prefabs/corner_05.prefab
+  uploadId: 883148

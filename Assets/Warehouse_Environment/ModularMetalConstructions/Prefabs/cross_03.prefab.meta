@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 85d93cb26d960294b9a1017f28879600
+timeCreated: 1427654441
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52856
+  packageName: Warehouse Building
+  packageVersion: 1.3
+  assetPath: Assets/Warehouse_Environment/ModularMetalConstructions/Prefabs/cross_03.prefab
+  uploadId: 883148

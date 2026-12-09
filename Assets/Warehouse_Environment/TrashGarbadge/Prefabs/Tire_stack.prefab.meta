@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 940a8db26dca4254788e178009e1368e
+timeCreated: 1433524951
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52856
+  packageName: Warehouse Building
+  packageVersion: 1.3
+  assetPath: Assets/Warehouse_Environment/TrashGarbadge/Prefabs/Tire_stack.prefab
+  uploadId: 883148

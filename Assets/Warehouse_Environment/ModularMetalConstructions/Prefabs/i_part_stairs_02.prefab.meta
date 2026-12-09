@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5269298e419acfe4b98415463c2829d9
+timeCreated: 1427654872
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52856
+  packageName: Warehouse Building
+  packageVersion: 1.3
+  assetPath: Assets/Warehouse_Environment/ModularMetalConstructions/Prefabs/i_part_stairs_02.prefab
+  uploadId: 883148

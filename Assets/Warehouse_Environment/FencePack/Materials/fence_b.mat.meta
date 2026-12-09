@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 78fe8916ac297e64a8fd32ab9dd09bd4
+timeCreated: 1428608703
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52856
+  packageName: Warehouse Building
+  packageVersion: 1.3
+  assetPath: Assets/Warehouse_Environment/FencePack/Materials/fence_b.mat
+  uploadId: 883148

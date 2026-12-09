@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3ee8aebef87c04e4abc04085aa148455
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52856
+  packageName: Warehouse Building
+  packageVersion: 1.3
+  assetPath: Assets/Warehouse_Environment/IndustrialLights/Models/Materials/_lightsdefault.mat
+  uploadId: 883148

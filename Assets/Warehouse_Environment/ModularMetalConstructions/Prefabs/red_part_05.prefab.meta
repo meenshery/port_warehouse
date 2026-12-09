@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 00593b56d0192614e825ddb82d7bdb2d
+timeCreated: 1427655048
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52856
+  packageName: Warehouse Building
+  packageVersion: 1.3
+  assetPath: Assets/Warehouse_Environment/ModularMetalConstructions/Prefabs/red_part_05.prefab
+  uploadId: 883148

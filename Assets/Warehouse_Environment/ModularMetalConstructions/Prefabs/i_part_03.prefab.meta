@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 01a3565e7541ef849b606130fb738fd6
+timeCreated: 1427654785
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52856
+  packageName: Warehouse Building
+  packageVersion: 1.3
+  assetPath: Assets/Warehouse_Environment/ModularMetalConstructions/Prefabs/i_part_03.prefab
+  uploadId: 883148

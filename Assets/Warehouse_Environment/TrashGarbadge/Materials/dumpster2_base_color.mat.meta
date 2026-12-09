@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8a0ddff8eb67ab34da0c7e11ad186caf
+timeCreated: 1433524184
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 52856
+  packageName: Warehouse Building
+  packageVersion: 1.3
+  assetPath: Assets/Warehouse_Environment/TrashGarbadge/Materials/dumpster2_base_color.mat
+  uploadId: 883148
